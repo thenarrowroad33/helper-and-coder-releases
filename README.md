@@ -4,13 +4,11 @@ Helper And Coder is a calm personal AI assistant. This Android app opens the **h
 
 ## Download
 
-Download the latest APK from the **Releases** page, or tap the direct link:
+Download the latest APK from the **Releases** page:
 
-[Download HelperAndCoder-Hosted.apk](https://github.com/thenarrowroad33/helper-and-coder-releases/raw/main/HelperAndCoder-Hosted.apk)
+https://github.com/thenarrowroad33/helper-and-coder-releases/releases/latest
 
-Direct link: `https://github.com/thenarrowroad33/helper-and-coder-releases/raw/main/HelperAndCoder-Hosted.apk`
-
-SHA-256: `052d973ef387e99c930a84c6b45139158d062f6003a84bde6fd4993f52d22fb0`
+Each release includes `HelperAndCoder-Hosted.apk` and `SHA256SUMS.txt`.
 
 ## Install
 
@@ -46,8 +44,8 @@ Your chats, memories, library, goals, and settings stay in the app on your devic
 
 ## Copyright
 
-Helper And Coder, its private server code, prompt, soul, and THEOLOGY are protected. No copying, redistribution, reselling, or commercial use without written permission. No source code or private prompt is included in this repository.
+Helper And Coder, its private server code, prompt, soul, and THEOLOGY are protected. No copying, redistribution, reselling, or commercial use without written permission. No private server source or prompt is included in this repository. The Android wrapper source is public for transparent building.
 
 ## Updates
 
-This is version 1.0.0 of the hosted Android app. The web app updates automatically on the server. A newer APK, when needed, will be posted on the Releases page.
+The web app updates automatically on the server. A newer APK, when needed, will be posted on the Releases page.
